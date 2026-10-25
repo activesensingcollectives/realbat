@@ -30,27 +30,6 @@ logger = logging.getLogger("MPR")
 logger.setLevel(logging.INFO)
 
 
-# def tristar_mellen_pachter(mic_array, di, normal_vector):
-#     """Wrapper around mellen_pachter_raquet_2003
-#     which only outputs positive y axis sources.
-#     """
-#     sources = mellen_pachter_raquet_2003(mic_array, di)
-#     print("sources:", sources)
-#     infront_of_array = []
-#     if sources.size > 3:
-#         for each in sources:
-#             d = np.array(each) - mic_array[0, :]
-#             d_dot_n = np.dot(d, normal_vector)
-#             if d_dot_n >= 0:
-#                 infront_of_array.append(each)
-#     elif sources.size == 3:
-#         x, y, z = sources
-
-#         if z >= 0:
-#             infront_of_array.append(sources)
-#     return infront_of_array
-
-
 def tristar_mellen_pachter(mic_array, di, normal_vector):
     """Wrapper around mellen_pachter_raquet_2003
     which only outputs positive y/z axis sources.

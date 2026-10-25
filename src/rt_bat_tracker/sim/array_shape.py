@@ -277,7 +277,7 @@ MIC_SEPARATION = [0.8, 1.2]  # in meters
 MIC_DEPTH = [0.1, 0.3, 0.5, 0.7, 1.1]  # in meters
 N_MIC = [6, 7]
 ARRAY_SHAPE = [
-    "test",
+    "custom",
 ]  # "star", "prism", "paraboloid", "random", "custom", "test"]
 
 arrays = []
@@ -406,7 +406,7 @@ ax.set_ylabel("y")
 ax.set_zlabel("z")
 ax.set_box_aspect((2, 2, 2))
 
-plt.show()
+# plt.show()
 
 # %% compute delays for each couple source microphone in any
 sources_df["arr_id"] = np.nan
