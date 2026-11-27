@@ -1,14 +1,7 @@
 # Welcome to rt-bat-tracker
 
-|        |        |
-|--------|--------|
-| Package | [![Latest PyPI Version](https://img.shields.io/pypi/v/rt-bat-tracker.svg)](https://pypi.org/project/rt-bat-tracker/) [![Supported Python Versions](https://img.shields.io/pypi/pyversions/rt-bat-tracker.svg)](https://pypi.org/project/rt-bat-tracker/)  |
-| Meta   | [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md) |
 
-*TODO: the above badges that indicate python version and package version will only work if your package is on PyPI.
-If you don't plan to publish to PyPI, you can remove them.*
-
-rt-bat-tracker is a project that (describe what it does here).
+rt-bat-tracker is the full software running in RealBat, a real-time tracking system of bats echolocation calls based on a microphone array.
 
 ## Get started
 ENVIRONMENT:
