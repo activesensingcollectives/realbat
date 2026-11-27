@@ -26,13 +26,6 @@ $ pip install rt-bat-tracker
 
 TODO: Add a brief example of how to use the package to this section
 
-To use rt-bat-tracker in your code:
-
-```python
->>> import rt-bat-tracker
->>> rt-bat-tracker.hello_world()
-```
-
 ## Copyright
 
 - Copyright © 2026 Giovanni Baldini.
